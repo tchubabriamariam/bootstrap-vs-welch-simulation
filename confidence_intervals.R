@@ -141,10 +141,10 @@ for(d in dists){
 }
 Sys.time()-t_start #how long it took
 res <- do.call(rbind,res)
-setwd("/Users/admin/Desktop/year 4/Statistics In Programming/project")
+#setwd("/Users/admin/Desktop/year 4/Statistics In Programming/project")
 write.csv(res,"ci_simulations.csv",row.names=FALSE)
 head(res) 
-getwd()
+#getwd()
 
 
 #performance measures
