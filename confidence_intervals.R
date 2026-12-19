@@ -1,5 +1,9 @@
-#this is ci part
-
+#Statistics with Programming - Project
+#Confidence interval part: Welch, percentile bootstrap and BCa bootstrap
+#Mariam Tchubabria and Irakli Diasamidze
+#Software: R, base R only (no extra packages)
+#how to run: put this file in a folder and source it. It saves ci_simulations.csv,
+#table_ci.csv and the plots coverage.pdf and width.pdf in the same folder.
 #Welch t confidence interval
 
 #theta hat = mean(x2)-mean(x1), so we always do group 2 minus group 1
